@@ -1,0 +1,22 @@
+# python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# env
+.env
+.venv/
+venv/
+
+# data/artifacts
+data/
+*.faiss
+*.pkl
+*.db
+
+# OS
+.DS_Store
+Thumbs.db

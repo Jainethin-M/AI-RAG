@@ -1,0 +1,71 @@
+rag-knowledge-assistant/
+├── README.md
+├── .env.example
+├── requirements.txt
+├── .gitignore
+├── backend/
+│   ├── app/
+│   │   ├── __init__.py
+│   │   ├── main.py
+│   │   ├── api/
+│   │   │   ├── __init__.py
+│   │   │   └── routes.py
+│   │   ├── core/
+│   │   │   ├── __init__.py
+│   │   │   ├── config.py
+│   │   │   ├── container.py
+│   │   │   ├── logging.py
+│   │   │   ├── middleware.py
+│   │   │   ├── security.py
+│   │   │   └── utils.py
+│   │   ├── ingestion/
+│   │   │   ├── __init__.py
+│   │   │   ├── chunker.py
+│   │   │   ├── ingest.py
+│   │   │   └── parsers.py
+│   │   ├── llm/
+│   │   │   ├── __init__.py
+│   │   │   ├── base.py
+│   │   │   ├── extractive_provider.py
+│   │   │   └── openai_compatible_provider.py
+│   │   ├── retrieval/
+│   │   │   ├── __init__.py
+│   │   │   ├── citations.py
+│   │   │   ├── embedder.py
+│   │   │   ├── keyword_index.py
+│   │   │   ├── query_rewrite.py
+│   │   │   ├── retriever.py
+│   │   │   ├── safety.py
+│   │   │   └── validator.py
+│   │   ├── schemas/
+│   │   │   ├── __init__.py
+│   │   │   └── models.py
+│   │   ├── services/
+│   │   │   ├── __init__.py
+│   │   │   ├── feedback_service.py
+│   │   │   ├── ingest_service.py
+│   │   │   └── rag_service.py
+│   │   └── storage/
+│   │       ├── __init__.py
+│   │       ├── doc_store.py
+│   │       ├── feedback_store.py
+│   │       ├── faiss_store.py
+│   │       ├── pgvector_store.py
+│   │       └── vector_store_base.py
+│   └── tests/
+│       ├── __init__.py
+│       ├── test_chunker.py
+│       ├── test_citations.py
+│       └── test_retrieval_integration.py
+├── ui/
+│   ├── streamlit_app.py
+│   └── ui_utils.py
+├── scripts/
+│   ├── bootstrap_sample_docs.py
+│   ├── evaluate.py
+│   └── ingest_folder.py
+├── sample_docs/
+│   ├── sample_handbook.md
+│   └── sample_product_faq.html
+└── eval/
+    └── eval_questions.jsonl

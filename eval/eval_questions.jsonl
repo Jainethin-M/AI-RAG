@@ -1,0 +1,5 @@
+{"question":"How many remote work days per week are allowed?","relevant_doc_names":["sample_handbook.md"]}
+{"question":"What security steps are required for remote access?","relevant_doc_names":["sample_handbook.md"]}
+{"question":"What is the warranty period for the ACME Widget Pro?","relevant_doc_names":["sample_product_faq.html"]}
+{"question":"What is the support email address?","relevant_doc_names":["sample_product_faq.html","sample_report.pdf"]}
+{"question":"How many PTO days do full-time employees receive per year?","relevant_doc_names":["sample_handbook.md"]}
